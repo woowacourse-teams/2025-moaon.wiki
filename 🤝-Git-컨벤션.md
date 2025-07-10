@@ -56,7 +56,7 @@
 
 ## 4. 이슈 템플릿
 
-경로: `.github/ISSUE_TEMPLATE/ISSUE_TEMPLATE.m`
+경로: `.github/ISSUE_TEMPLATE/ISSUE_TEMPLATE.md`
 
 ```markdown
 ---
