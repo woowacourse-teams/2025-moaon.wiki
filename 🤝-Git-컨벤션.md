@@ -1,6 +1,6 @@
 ## 1. git branch 전략
 
-https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-github-flow-git-flow-%F0%9F%93%88-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5
+[📈 깃 브랜치 전략 정리](https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-github-flow-git-flow-%F0%9F%93%88-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 - git flow vs github flow vs gitlab flow
     - **git flow (선정)**
@@ -18,9 +18,9 @@ https://inpa.tistory.com/entry/GIT-%E2%9A%A1%EF%B8%8F-github-flow-git-flow-%F0%9
 
 ## 2. 커밋 컨벤션
 
-https://gist.github.com/stephenparish/9941e89d80e2bc58a153
+- [Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)
 
-https://velog.io/@archivvonjang/Git-Commit-Message-Convention
+- [Commit Message Convention](https://velog.io/@archivvonjang/Git-Commit-Message-Convention)
 
 - tag: title
 - `feat: subject`
