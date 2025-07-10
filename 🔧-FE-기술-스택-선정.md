@@ -77,7 +77,7 @@
 
 ### 검토 링크
 
-👉 [[토스 기술블로그 - 패키지 매니저 비교](https://toss.tech/article/lightning-talks-package-manager)](https://toss.tech/article/lightning-talks-package-manager)
+[👉 토스 기술블로그 - 패키지 매니저 비교](https://toss.tech/article/lightning-talks-package-manager)
 
 - **npm**
     - ⚠️ 속도 느림
