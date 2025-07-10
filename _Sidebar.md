@@ -1,6 +1,8 @@
 ## 🏡 [[Home]]
 
 ## 📚 Docs
-### [🧑‍🎨 FE](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%93%9A-FE-Docs)
+- [👫 TEAM](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%93%9A-TEAM-Docs)
 
-### [🧑‍💻 BE](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%93%9A-BE-Docs)
+- [🧑‍🎨 FE](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%93%9A-FE-Docs)
+
+- [🧑‍💻 BE](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%93%9A-BE-Docs)
