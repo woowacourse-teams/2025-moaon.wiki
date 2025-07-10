@@ -58,40 +58,41 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 export default {
-  entry: "./src/main.tsx",
+  entry: "./src/main.tsx", // 진입점
   output: {
-    filename: "bundle.js",
-    path: path.resolve(__dirname, "dist"),
-    clean: true,
+    filename: "bundle.js", // 출력 파일 이름
+    path: path.resolve(__dirname, "dist"), // 출력 파일이 저장될 절대 경로
+    clean: true, // 빌드 전에 dist 폴더 내용 삭제
   },
   resolve: {
-    extensions: [".ts", ".tsx", ".js"],
+    extensions: [".ts", ".tsx", ".js"], // 모듈을 불러올 때 생략 가능한 파일 확장자 목록
   },
   module: {
     rules: [
       {
         test: /\.(ts|tsx)$/,
-        use: "ts-loader",
+        use: "ts-loader", // typescript loader
         exclude: /node_modules/,
       },
       {
         test: /\.css$/i,
-        use: ["style-loader", "css-loader"],
+        use: ["style-loader", "css-loader"], // css 관련 loader (현재 reset.css를 사용하고 있어서 필요)
       },
     ],
   },
   plugins: [
+    // script 태그 삽입해주는 플러그인
     new HtmlWebpackPlugin({
       template: "./public/index.html",
     }),
   ],
   devServer: {
-    static: "./dist",
-    port: 3000,
-    open: true,
-    hot: true,
+    static: "./dist",   // 정적 파일이 위치한 폴더를 설정합니다.
+    port: 3000,         // 개발 서버가 실행될 포트를 지정합니다.
+    open: true,         // 서버 시작 시 브라우저를 자동으로 엽니다.
+    hot: true           // HMR(Hot Module Replacement)을 활성화하여 변경 사항을 페이지 새로고침 없이 반영합니다.
   },
-  mode: "development",
+  mode: "development", // 추후 "production" 설정 추가 예정
 };
 
 ```
