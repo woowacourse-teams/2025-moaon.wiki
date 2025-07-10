@@ -1,3 +1,8 @@
 Welcome to the 2025-moaon wiki!
 
-- [개발 문서](https://github.com/woowacourse-teams/2025-moaon/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
+
+## [🧑‍🎨 FE]()
+- [기술 스택 선정](https://github.com/woowacourse-teams/2025-moaon/wiki/FE-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
+
+## [🧑‍💻 BE]()
+- [개발]()
