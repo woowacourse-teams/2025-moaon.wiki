@@ -1,4 +1,5 @@
-Welcome to the 2025-moaon wiki!
+## 🎙️ Slogan
+프로젝트를 모아모아, 모아온
 
 
 # 📚 Docs
