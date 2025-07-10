@@ -1,4 +1,4 @@
-- [🎲 개발 컨벤션](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%8E%B2-%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [🚥 API 문서](https://tattered-drive-af3.notion.site/API-22a4b522306480a398f7f25403111964?source=copy_link)
-- [🛠️ 기술 스택 선정](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
-- [🐳 도커 MySQL 연결 문제](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%90%B3-%EB%8F%84%EC%BB%A4-MySQL-%EC%97%B0%EA%B2%B0-%EB%AC%B8%EC%A0%9C)
+- [[🎲 개발 컨벤션]]
+- [[🚥 API 문서]]
+- [[🛠️ 기술 스택 선정]]
+- [[🐳 도커 MySQL 연결 문제]]
