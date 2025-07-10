@@ -1,4 +1,4 @@
 - [[🎲 개발 컨벤션]]
-- [[🚥 API 문서]]
+- [🚥 API 문서](https://tattered-drive-af3.notion.site/API-22a4b522306480a398f7f25403111964?source=copy_link)
 - [[🛠️ 기술 스택 선정]]
 - [[🐳 도커 MySQL 연결 문제]]
