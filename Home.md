@@ -3,7 +3,7 @@ Welcome to the 2025-moaon wiki!
 
 # 📚 Docs
 
-### [👫 TEAM]()
+### [👫 TEAM](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%93%9A-TEAM-Docs)
 
 ### [🧑‍🎨 FE](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%93%9A-FE-Docs)
 
