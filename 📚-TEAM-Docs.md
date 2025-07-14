@@ -1,2 +1,2 @@
 - [🤝 Git 컨벤션](https://github.com/woowacourse-teams/2025-moaon/wiki/%F0%9F%A4%9D-Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [[안녕]]
+- [[회의]]
