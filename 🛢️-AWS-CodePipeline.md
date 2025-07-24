@@ -1,4 +1,4 @@
-### 🔗 [[AWS CodePipeline](https://ap-northeast-2.console.aws.amazon.com/codesuite/codepipeline/pipelines/moaon/view?region=ap-northeast-2)](https://ap-northeast-2.console.aws.amazon.com/codesuite/codepipeline/pipelines/moaon/view?region=ap-northeast-2)
+### 🔗 [AWS CodePipeline](https://ap-northeast-2.console.aws.amazon.com/codesuite/codepipeline/pipelines/moaon/view?region=ap-northeast-2)
 
 주요 역할:
 
@@ -13,4 +13,4 @@
 - 모니터링: 실시간 배포 상태 추척 및 각 스테이지별 성공/실패 확인
 - 알림: SNS 연동을 통한 배포 상태 알림 및 승인 프로세스 지원
 
-![스크린샷 2025-07-20 오후 11.32.43.png](attachment:ca900f03-919d-489a-867f-ae5276789569:스크린샷_2025-07-20_오후_11.32.43.png)
+<img width="100%" alt="스크린샷 2025-07-20 오후 11 32 43" src="https://github.com/user-attachments/assets/39d92546-c940-4f56-8d4b-c2036ac160dd" />
